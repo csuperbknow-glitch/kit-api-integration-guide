@@ -1,0 +1,15 @@
+---
+
+# Suggested Folder Structure
+
+
+kit-api-integration-guide/
+│
+├── README.md
+├── webhook-examples/
+│   └── subscriber-created.json
+├── troubleshooting-notes/
+│   └── duplicate-sync-issues.md
+├── api-request-samples/
+│   └── subscriber-request.json
+└── screenshots/
